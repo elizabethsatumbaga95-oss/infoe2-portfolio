@@ -1,0 +1,29 @@
+ASSET CREDITS
+
+activity1: Analysis is my own. The designs shown belong to their respective owners. Fonts: Arial.
+
+activity2: My original work. Fonts: Arial.
+
+activity3: My original work. Fonts: Arial.
+
+activity4: My original work. Fonts: Arial.
+
+lab1: Image by AKobert (Pinterest) (https://pin.it/6gcrs4Duy). Fonts: none (no added text).
+
+lab2: Conservation International, by Will McCarry (https://www.conservation.org/news/5-ways-the-ocean-keeps-our-climate-in-check); Woods Hole Oceanographic Institution, photo by Neom via Unsplash (https://www.whoi.edu/ocean-learning-hub/ocean-facts/why-is-the-ocean-vital-for-our-survival/); Underwater Landscape, by Gabriel Barathieu (https://www.underwater-landscape.com/en/-/galeries/photo-sous-marine/coquillage-et-etoile-de-mer/-/medias/be132492-76b1-4e29-aba2-e79660c9d29e-split-level-cassis-cornuta-mayotte-lagoon); Yale Environment 360, by Alastair Bland (https://e360.yale.edu/features/as-oceans-warm-the-worlds-giant-kelp-forests-begin-to-disappear); Berkeley Lab, by Jon Weiner (https://newscenter.lbl.gov/2014/01/13/berkeley-lab-and-cal-state-long-beach-researchers-launch-kelp-watch-to-determine-extent-of-fukushima-contamination/); DeeperBlue, by Sam Helmy (https://www.deeperblue.com/coral-resilience-in-the-indo-pacific-is-better-than-the-atlantic/); StockCake (screenshot) (https://stockcake.com/i/underwater-sandy-landscape_641561_996602); GreaterGood, by Matthew Russell (https://greatergood.com/blogs/news/ocean-sounds-coral). Fonts: Bernard MT Condensed, Monotype Corsiva, Cooper Black, Britannic Bold, Rockwell Extra Bold.
+
+lab3: Photo from Dr Hass Clinic, by a GMC-registered surgeon (https://drhassclinic.co.uk/conditions/active-acne/). Fonts: none (no added text).
+
+lab4: Coral reef and fish image by Max Prasolenko on Vecteezy (https://www.vecteezy.com/photo/59999019-coral-reef-underwater-ocean-scene-colorful-coral-bright-light-tropical-sea-life-aquatic-ecosystem-beautiful-coral-reef-marine-landscape-sea-floor-vibrant-colors); Turtle photo by Wexor Tmg on Unsplash (https://unsplash.com/photos/L-2p8fapOA8). Fonts: Cooper Black, Perpetua.
+
+lab5: Petfinder, by Purina (https://www.petfinder.com/dogs-and-puppies/breeds/golden-retriever/); Decathlon Outdoor (https://www.decathlon-outdoor.com/en/explore/france/relaxing-loop-in-the-marchal-valley-62b5ce32e8e23). Fonts: none (no added text).
+
+lab6: Panther silhouette, stars and circle: Adobe Photoshop shapes. Fonts: Rockwell Extra Bold, Lucida Calligraphy, Arial.
+
+lab7: 4K Wallpapers (https://4kwallpapers.com/fantasy/lofi-girl-working-14820.html). Fonts: none (no added text).
+
+lab8: Girl: Westend61 (https://www.westend61.de/en/photo/ABZF02515/back-view-of-woman-standing-on-the-beach-looking-at-the-sea-fuerteventura-spain). Trees, lake and dock: Magnific nature backgrounds (https://www.magnific.com/photos/nature-background). Sky: Magnific sky photo (https://www.magnific.com/free-photo/landscape-spring-field-with-wheat-sprouts-bright-blue-sky-with-cumulus-clouds-early-spring_417426182.htm). Mountain: Magnific mountain collection (https://www.magnific.com/free-photos-vectors/a-mountain). Fonts: Cooper Black, Perpetua, Monotype Corsiva.
+
+lab9: iStock: school of fish and coral reef (https://www.istockphoto.com/search/2/image-film?phrase=school+of+fish+coral+reef&tracked_gsrp_landing=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Fschool-of-fish-coral-reef&tracked_gsrp_referrer=android-app%3A%2F%2Fcom.google.android.googlequicksearchbox%2F&sort=mostpopular&excludenudity=true); iStock: ocean marine life (https://www.istockphoto.com/search/2/image-film?phrase=ocean+marine+life&tracked_gsrp_landing=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Focean-marine-life&tracked_gsrp_referrer=android-app%3A%2F%2Fcom.google.android.googlequicksearchbox%2F&sort=mostpopular&excludenudity=true); iStock: underwater coral reef landscape (https://www.istockphoto.com/search/2/image-film?phrase=underwater+coral+reef+landscape&tracked_gsrp_landing=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Funderwater-coral-reef-landscape&tracked_gsrp_referrer=android-app%3A%2F%2Fcom.google.android.googlequicksearchbox%2F&sort=mostpopular&excludenudity=true); Berkeley Lab, by Jon Weiner (https://newscenter.lbl.gov/2014/01/13/berkeley-lab-and-cal-state-long-beach-researchers-launch-kelp-watch-to-determine-extent-of-fukushima-contamination/). Logo: generated with Google Gemini. Fonts: Cooper Black, Bookman Old Style, Perpetua, Britannic Bold, Arial Rounded MT Bold.
+
+lab10: Photos: see the Lab 2 and Lab 9 sources. Logo: generated with Google Gemini. Fonts: Bernard MT Condensed, Monotype Corsiva, Cooper Black, Britannic Bold, Rockwell Extra Bold.
